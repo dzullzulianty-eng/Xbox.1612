@@ -1,0 +1,6 @@
+This integration workflow fetches Ashnar2602/X-OG_Mobile at build time.
+X-OG Mobile is an experimental Android port of xemu for original Xbox emulation.
+It is not affiliated with Microsoft, Xbox, or the upstream xemu project.
+See the upstream repository for its GPL and third-party license notices:
+https://github.com/Ashnar2602/X-OG_Mobile
+This ZIP does not include any Xbox firmware, BIOS, MCPX ROM, HDD image, or games.
